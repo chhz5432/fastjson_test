@@ -1,0 +1,7 @@
+﻿runtime	java version "17.0.4.1" 2022-08-18 LTS | Java(TM) SE Runtime Environment (build 17.0.4.1+1-LTS-2) | Java HotSpot(TM) 64-Bit Server VM (build 17.0.4.1+1-LTS-2, mixed mode, sharing)
+timezone	China Standard Time
+fastjson-1.2.83.jar	sha256:641a4d65ab32fbfdccd9c718e3f83ebc4caabdb5e4fe5b3d51527c5fe692631d
+fastjson-2.0.62.jar	sha256:e2f36283fc01737269178b9b719dfa846ef88aeddaf25686a5fed93d9a0bb780
+fastjson2-2.0.62.jar	sha256:b0ca13b9925d6c4395c4341e55ef4307b0f06e7110a3b473976638fbb253a4b0
+fastjson2-extension-2.0.62.jar	sha256:4e4bcbbbb951ddc7f128417cd8c30ec40f571643308f80d46fdae60bc0a801b1
+japicmp-0.23.1.jar	sha256:f2300a8531b68e25b678247874a1eae13a07d6842a4a1236845481fc90c5c6c7

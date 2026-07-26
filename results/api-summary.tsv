@@ -1,0 +1,7 @@
+﻿metric	count
+removed_public_classes	109
+binary_incompatible_public_classes	148
+source_incompatible_public_classes	154
+removed_public_methods	805
+removed_public_constructors	144
+removed_public_fields	198

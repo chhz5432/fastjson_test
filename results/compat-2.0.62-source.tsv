@@ -1,0 +1,52 @@
+environment.label	compat-2.0.62-source
+environment.java	17.0.4.1+1-LTS-2
+environment.timezone	Asia/Shanghai
+artifact.json.location	file:/C:/Users/Administrator/Desktop/wsi/fastjson-comparison/.deps/fastjson-2.0.62.jar
+artifact.json.version	<null>
+artifact.json.versionConstant	2.0.61
+bean.serialize	{"id":7,"tags":["a","b"],"userName":"Ada"}
+bean.deserialize	7:Ada
+bean.unknownField	7:null
+bean.smartMatch.default	19
+bean.smartMatch.disabled	0
+annotation.serialize	{"renamed":"ok","created":"2020-01-02 11:04:05"}
+annotation.deserialize	ok:null:1577934245000
+record.serialize	{"id":3,"name":"record"}
+record.deserialize	RecordBean[id=3, name=record]
+generic.typeReference	comparison.LegacyProbe$Bean:2
+array.toJavaList	[Bean(1,null), Bean(2,null)]
+null.default	{"id":1}
+null.writeMapNullValue	{"id":1,"tags":null,"userName":null}
+date.util.default	1577934245000
+date.util.writeDateUseDateFormat	"2020-01-02 11:04:05"
+date.localDate	1577894400000
+date.localDateTime	1577934245000
+date.instant	1577934245000
+number.untyped.classes	Integer:1,Long:2147483648,BigInteger:9223372036854775808123,BigDecimal:1.25
+number.bigDecimal.output	1000.00
+number.browserCompatible.long	"9007199254740993"
+enum.default	"READY"
+enum.toString	"ready-text"
+enum.unknown	null
+syntax.singleQuotes	1
+syntax.unquotedField	1
+syntax.trailingComma	1
+syntax.comment	1
+syntax.duplicateKey	2:Integer
+syntax.bytesUtf8	中文
+jsonObject.runtimeType	com.alibaba.fastjson.JSONObject
+jsonArray.runtimeType	com.alibaba.fastjson.JSONArray
+jsonObject.toJavaObject	8
+jsonPath.recursive	[root, leaf]
+jsonPath.filter	[b]
+reference.shared.default	{"left":{"name":"same"},"right":{"$ref":"$.left"}}
+reference.circular.default	{"name":"root","self":{"$ref":".."}}
+reference.parse.identity	true
+feature.arrayToBean	5:array
+filter.value	{"id":0,"userName":"ADA"}
+custom.serializer	"CNY 12.30"
+autotype.config.enabled	false
+autotype.config.safeMode	false
+autotype.payload	{"@type":"comparison.LegacyProbe$AutoTypeBean","value":"safe"}
+autotype.default	com.alibaba.fastjson.JSONObject:{"@type":"comparison.LegacyProbe$AutoTypeBean","value":"safe"}
+autotype.explicitAllow	comparison.LegacyProbe$AutoTypeBean:AutoTypeBean(safe)

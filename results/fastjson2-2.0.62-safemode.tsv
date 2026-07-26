@@ -1,0 +1,55 @@
+environment.label	fastjson2-2.0.62-safemode
+environment.java	17.0.4.1+1-LTS-2
+environment.timezone	Asia/Shanghai
+artifact.json.location	file:/C:/Users/Administrator/Desktop/wsi/fastjson-comparison/.deps/fastjson2-2.0.62.jar
+artifact.json.version	<null>
+artifact.json.versionConstant	2.0.61
+bean.serialize	{"id":7,"tags":["a","b"],"userName":"Ada"}
+bean.deserialize	7:Ada
+bean.unknownField	7:null
+bean.smartMatch.default	0
+bean.smartMatch.enabled	19
+annotation.serialize	{"renamed":"ok","created":"2020-01-02 11:04:05"}
+annotation.deserialize	ok:null:1577934245000
+record.serialize	{"id":3,"name":"record"}
+record.deserialize	RecordBean[id=3, name=record]
+generic.typeReference	comparison.NativeV2Probe$Bean:2
+array.toJavaList	[Bean(1,null), Bean(2,null)]
+null.default	{"id":1}
+null.writeNulls	{"id":1,"tags":null,"userName":null}
+date.util.default	"2020-01-02 11:04:05"
+date.util.millis	1577934245000
+date.localDate	"2020-01-02"
+date.localDateTime	"2020-01-02 11:04:05"
+date.instant	"2020-01-02T03:04:05Z"
+number.untyped.classes	Integer:1,Long:2147483648,BigInteger:9223372036854775808123,BigDecimal:1.25
+number.bigDecimal.output	1000.00
+number.browserCompatible.long	"9007199254740993"
+enum.default	"READY"
+enum.toString	"ready-text"
+enum.unknown	null
+syntax.singleQuotes	1
+syntax.unquotedField.default	THREW:com.alibaba.fastjson2.JSONException:not allow unquoted fieldName, offset 2, character i, line 1, column 2, fastjson-version 2.0.61 {id:1}
+syntax.unquotedField.enabled	1
+syntax.trailingComma	1
+syntax.comment	1
+syntax.duplicateKey	2:Integer
+syntax.bytesUtf8	中文
+jsonObject.runtimeType	com.alibaba.fastjson2.JSONObject
+jsonArray.runtimeType	com.alibaba.fastjson2.JSONArray
+jsonObject.toJavaObject	8
+jsonPath.recursive	[root, leaf]
+jsonPath.filter	[b]
+reference.shared.default	{"left":{"name":"same"},"right":{"name":"same"}}
+reference.shared.enabled	{"left":{"name":"same"},"right":{"$ref":"$.left"}}
+reference.circular.default	THREW:com.alibaba.fastjson2.JSONException:level too large : 2049
+reference.circular.enabled	{"name":"root","self":{"$ref":".."}}
+reference.parse.identity	true
+feature.arrayToBean	5:array
+filter.value	{"id":0,"userName":"ADA"}
+custom.serializer	"CNY 12.30"
+autotype.payload	{"@type":"comparison.NativeV2Probe$AutoTypeBean","value":"safe"}
+autotype.default	com.alibaba.fastjson2.JSONObject:{"@type":"comparison.NativeV2Probe$AutoTypeBean","value":"safe"}
+autotype.supportFeature	com.alibaba.fastjson2.JSONObject:{"@type":"comparison.NativeV2Probe$AutoTypeBean","value":"safe"}
+autotype.allowFilter	comparison.NativeV2Probe$AutoTypeBean:AutoTypeBean(safe)
+autotype.providerClass	com.alibaba.fastjson2.reader.ObjectReaderProvider
