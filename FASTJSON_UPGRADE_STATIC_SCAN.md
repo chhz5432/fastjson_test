@@ -12,6 +12,18 @@
 .\scan-project.ps1 -Root C:\path\to\service
 ```
 
+扫描十几个工程并输出带代码路径、类名、方法名、行列、代码上下文及修复/测试建议的 Excel/CSV/JSON 表格：
+
+```powershell
+python .\scan_fastjson_upgrade.py C:\path\to\all-services `
+  -o C:\reports\fastjson `
+  --dependency-dir C:\path\to\offline-python-deps
+```
+
+离线依赖和完整参数见 [STATIC_SCANNER_README.md](STATIC_SCANNER_README.md)。
+
+报告会额外区分明确 `1.x`、`com.alibaba:fastjson:2.x` 兼容包、原生 `com.alibaba.fastjson2`、版本未解析和混用状态；不要把“版本未声明/变量未解析”自动当成 1.x。建议正式扫描加 `--scan-archives`，让脚本同时检查 `target/build` 内最终 JAR 的条目、`pom.properties` 和 class 常量池引用。
+
 也可以先用下面这一组最高风险关键字快速筛选：
 
 ```text

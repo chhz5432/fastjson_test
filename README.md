@@ -19,4 +19,28 @@
 .\scan-project.ps1 -Root C:\path\to\project
 ```
 
+## Python 静态扫描器（内网 Windows/Linux）
+
+只需复制 `scan_fastjson_upgrade.py`；规则已内置，不依赖本仓库其他文件。机器需有 Python 3（推荐 3.12）。生成 XLSX 时，再把 `openpyxl 3.1.5`、`et_xmlfile 2.0.0` 一并复制，并将它们的父目录传给 `--dependency-dir`；`itcl` 不需要。
+
+Windows PowerShell：
+
+```powershell
+python .\scan_fastjson_upgrade.py C:\code\all-services `
+  -o C:\reports\fastjson `
+  --dependency-dir C:\python-deps `
+  --scan-archives
+```
+
+Linux：
+
+```bash
+python3 ./scan_fastjson_upgrade.py /data/all-services \
+  -o /data/fastjson-report \
+  --dependency-dir /opt/python-deps \
+  --scan-archives
+```
+
+只需要 CSV/JSON 时无需第三方依赖，追加 `--formats csv,json` 即可。详细参数、输出字段和退出码见 [Python 静态扫描器说明](STATIC_SCANNER_README.md)。
+
 脚本固定使用 JDK 17、从 Maven Central HTTPS 下载精确 JAR 并校验 SHA-1。生成物位于 `results/`。

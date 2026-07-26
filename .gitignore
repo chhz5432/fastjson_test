@@ -1,5 +1,7 @@
 .deps/
 build/
+fastjson-scan-output/
+__pycache__/
 
 *.class
 *.log
